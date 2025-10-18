@@ -1,0 +1,189 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #1f1f1f;
+}
+
+header {
+  max-width: 1260px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white
+}
+
+section {
+  max-width: 1260px;
+  margin: 0 auto;
+  border-radius: 24px;
+}
+
+
+
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f1f1f;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #000;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 50px;
+}
+
+.hero.reverse {
+  flex-direction: row-reverse;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1,
+.hero-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  color: #6c6c6c;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #458ff6;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hero img {
+  max-width: 500px;
+}
+
+.services {
+  text-align: center;
+  padding: 60px 50px;
+}
+
+.services h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.services p {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  color: #6c6c6c;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.card img {
+  width: 40px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.card p {
+  color: #6c6c6c;
+  font-size: 14px;
+}
+
+.learn-more {
+  margin-top: 40px;
+}
+
+.testimonials {
+  background: linear-gradient(90deg, #67C3F3 0%, #5A98F2 100%);
+  padding: 60px 50px;
+  text-align: center;
+  color: white;
+}
+
+.testimonials h2 {
+  margin-bottom: 40px;
+}
+
+.testimonial-card {
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.testimonial-card .left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.testimonial-card p {
+  margin-top: 20px;
+  width: 50%;
+}
+
+.dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  margin: 0 5px;
+}
+
+.dots span:first-child {
+  background: white;
+}
+
+.articles {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.articles hr {
+  width: 60px;
+  margin: 10px auto 40px;
+  border: 1px solid #ccc;
+
+}
+
+.mack {
+  width: 133px;
+  height: 133px;
+  border-radius: 50%;
+  display: block;
+}
